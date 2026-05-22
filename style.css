@@ -53,4 +53,12 @@ form {
 span, label{
     font-weight: bold;
 }
-.spacing {margin-bottom: 10px;}
+.spacing {
+    margin-bottom: 10px;
+}
+#image2 {
+    clip-path: circle(30%);
+}
+#image3 {
+    clip-path: ellipse(70% 35%);
+}
