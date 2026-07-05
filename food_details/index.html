@@ -1,0 +1,144 @@
+export default function BlurReg() {
+  return <div className="bg-[rgba(0,0,0,0.15)] relative size-full" data-name="blur  reg" />;
+}
+import imgImage from "./9cf6d158ed31322c13674baad4cd7c634094f4cb.png";
+import imgRectangle19 from "./20279439350b224ba4f72ecc94d4171b7264e9aa.png";
+import imgRectangle20 from "./9b85ad0aa0bac5ed02614c2a5dd7ed7e61815c3b.png";
+
+function Hero() {
+  return <header className="bg-white block h-[270px] relative shrink-0 w-[1160px]" data-name="Hero" />;
+}
+
+function Text() {
+  return (
+    <div className="[word-break:break-word] content-stretch flex flex-col gap-[24px] h-full items-start leading-[0] not-italic relative shrink-0 w-[400px]" data-name="Text">
+      <div className="flex flex-col font-['Inter:Bold',sans-serif] font-bold justify-center relative shrink-0 text-[36px] text-white tracking-[-0.72px] w-full">
+        <h2 className="block leading-[1.2]">About Mesa</h2>
+      </div>
+      <div className="flex flex-col font-['Inter:Medium',sans-serif] font-medium justify-center relative shrink-0 text-[24px] text-[rgba(0,0,0,0.8)] tracking-[-0.12px] w-full">
+        <p className="leading-[1.45]">Welcome to Mesa Restaurant! We are delighted to have you with us and we do hope that you will enjoy dining at Mesa Restaurant home of fusion authentic Khmer cuisine in sophisticated surroundings. We are proud of our quality ingredients which are exclusively fresh, organic and locally sourced. Please enjoy your experience with us.</p>
+      </div>
+    </div>
+  );
+}
+
+function Feature() {
+  return (
+    <div className="bg-white content-stretch flex gap-[64px] h-[585px] items-center justify-center pb-[120px] px-[120px] relative shrink-0 w-[1324px]" data-name="Feature">
+      <div className="aspect-[576/388] flex-[1_0_0] min-w-px relative rounded-[16px]" data-name="Image">
+        <img alt="A portrait of you." className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage} />
+      </div>
+      <Text />
+    </div>
+  );
+}
+
+function Intro() {
+  return (
+    <section className="content-stretch flex flex-col h-[223px] items-start relative shrink-0 w-full" data-name="Intro">
+      <Hero />
+      <Feature />
+    </section>
+  );
+}
+
+function Interests() {
+  return <section className="block h-[632px] opacity-60 relative shrink-0 w-full" data-name="Interests" />;
+}
+
+function Container() {
+  return (
+    <main className="content-stretch flex flex-col h-[1308px] items-start relative shrink-0 w-full" tabIndex="-1" data-name="Container">
+      <Intro />
+      <Interests />
+    </main>
+  );
+}
+
+function Desktop() {
+  return (
+    <div className="bg-white content-stretch flex flex-col h-[881px] items-center justify-center overflow-x-clip overflow-y-auto relative shrink-0 w-[1280px]" data-name="Desktop">
+      <Container />
+    </div>
+  );
+}
+
+function Group() {
+  return (
+    <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid place-items-start relative shrink-0">
+      <div className="col-1 h-[400px] ml-0 mt-0 pointer-events-none relative rounded-[15px] row-1 w-[305px]">
+        <img alt="" className="absolute inset-0 max-w-none object-cover rounded-[15px] size-full" src={imgRectangle19} />
+        <div aria-hidden className="absolute border border-solid border-white inset-0 rounded-[15px]" />
+      </div>
+      <div className="bg-[rgba(255,255,255,0.53)] border border-solid border-white col-1 h-[21px] ml-[217px] mt-[348px] relative rounded-[15px] row-1 w-[75px]" />
+      <p className="[word-break:break-word] col-1 font-['Poppins:SemiBold',sans-serif] h-[23px] leading-[24px] ml-[198.5px] mt-[320.5px] not-italic relative row-1 text-[10px] text-white w-[68px]">View Detail</p>
+      <p className="[word-break:break-word] col-1 font-['Poppins:SemiBold',sans-serif] leading-[normal] ml-[15px] mt-[343px] not-italic relative row-1 text-[22px] text-white whitespace-nowrap">Mealea Watbo</p>
+    </div>
+  );
+}
+
+function Group2() {
+  return (
+    <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0">
+      <div className="bg-[rgba(255,255,255,0.53)] border border-solid border-white col-1 h-[21px] ml-[202px] mt-[5px] relative rounded-[15px] row-1 w-[75px]" />
+      <p className="[word-break:break-word] col-1 font-['Poppins:SemiBold',sans-serif] h-[23px] leading-[24px] ml-[211px] mt-[3px] not-italic relative row-1 text-[10px] text-white w-[68px]">View Detail</p>
+      <p className="[word-break:break-word] col-1 font-['Poppins:SemiBold',sans-serif] leading-[normal] ml-0 mt-0 not-italic relative row-1 text-[22px] text-white whitespace-nowrap">Mealea Watbo</p>
+    </div>
+  );
+}
+
+function Images1() {
+  return (
+    <div className="col-1 content-stretch flex h-[171px] items-center justify-center ml-[38.5px] mt-0 px-[8px] py-[32px] relative row-1 w-[1280px]" data-name="Images">
+      <Group2 />
+    </div>
+  );
+}
+
+function Group1() {
+  return (
+    <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid place-items-start relative shrink-0">
+      <div className="bg-[rgba(255,255,255,0.53)] border border-solid border-white col-1 h-[21px] ml-[202px] mt-[175.5px] relative rounded-[15px] row-1 w-[75px]" />
+      <p className="[word-break:break-word] col-1 font-['Poppins:SemiBold',sans-serif] h-[23px] leading-[24px] ml-[211px] mt-[173.5px] not-italic relative row-1 text-[10px] text-white w-[68px]">View Detail</p>
+      <p className="[word-break:break-word] col-1 font-['Poppins:SemiBold',sans-serif] leading-[normal] ml-0 mt-[170.5px] not-italic relative row-1 text-[22px] text-white whitespace-nowrap">Mealea Watbo</p>
+      <Images1 />
+    </div>
+  );
+}
+
+function Group3() {
+  return (
+    <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid place-items-start relative shrink-0">
+      <div className="col-1 h-[400px] ml-0 mt-0 pointer-events-none relative rounded-[15px] row-1 w-[305px]">
+        <img alt="" className="absolute inset-0 max-w-none object-cover rounded-[15px] size-full" src={imgRectangle20} />
+        <div aria-hidden className="absolute border border-solid border-white inset-0 rounded-[15px]" />
+      </div>
+      <div className="bg-[rgba(255,255,255,0.53)] border border-solid border-white col-1 h-[21px] ml-[217px] mt-[348px] relative rounded-[15px] row-1 w-[75px]" />
+      <p className="[word-break:break-word] col-1 font-['Poppins:SemiBold',sans-serif] h-[23px] leading-[24px] ml-[226px] mt-[346px] not-italic relative row-1 text-[10px] text-white w-[68px]">View Detail</p>
+      <p className="[word-break:break-word] col-1 font-['Poppins:SemiBold',sans-serif] leading-[normal] ml-[15px] mt-[343px] not-italic relative row-1 text-[22px] text-white whitespace-nowrap">Mealea Watbo</p>
+    </div>
+  );
+}
+
+function Images() {
+  return (
+    <div className="h-[171px] relative shrink-0 w-full" data-name="Images">
+      <div className="flex flex-row items-center justify-center size-full">
+        <div className="content-stretch flex gap-[16px] items-center justify-center leading-[0] px-[8px] py-[32px] relative size-full">
+          <Group />
+          <Group1 />
+          <Group3 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function Hero1() {
+  return (
+    <section className="content-stretch flex flex-col items-center justify-center pb-[30px] relative size-full" data-name="Hero 4">
+      <Desktop />
+      <Images />
+    </section>
+  );
+}
